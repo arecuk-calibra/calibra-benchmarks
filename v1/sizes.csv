@@ -1,0 +1,771 @@
+giab_sample,exome_panel,depth,caller,size,truth,recall,precision,recall_covered,happy_recall,happy_precision
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,466,94.206,98.0132,99.3072,94.206,98.0132
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,175,94.2857,98.2249,99.3865,94.3503,98.2249
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,38,86.8421,100.0,100.0,86.8421,100.0
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,12,91.6667,100.0,100.0,91.6667,100.0
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,184,96.7391,96.8085,100.0,96.8254,96.8085
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,40,90.0,100.0,97.2222,90.0,100.0
+HG001,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,466,92.9185,79.529,96.7667,92.9185,79.529
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,175,90.8571,84.6561,95.092,90.3955,84.6561
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,38,89.4737,94.4444,96.7742,89.4737,94.4444
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,12,91.6667,91.6667,100.0,91.6667,91.6667
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,184,96.1957,70.8171,98.2955,96.2963,70.8171
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,40,87.5,85.3659,94.4444,87.5,85.3659
+HG001,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,17,100.0,100.0,100.0,100.0,100.0
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,466,93.3476,92.6316,98.1524,93.5622,92.8421
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,175,92.0,91.0112,97.546,92.0904,91.0112
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,38,86.8421,100.0,100.0,86.8421,100.0
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,12,83.3333,100.0,90.0,83.3333,100.0
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,184,96.7391,90.5473,98.8636,97.3545,91.0448
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,40,92.5,100.0,100.0,92.5,100.0
+HG001,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,490,94.898,97.9381,99.3348,94.898,97.9381
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,148,96.6216,97.9866,99.2754,96.0,97.9866
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,54,83.3333,100.0,100.0,83.3333,100.0
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,19,94.7368,100.0,94.7368,94.7368,100.0
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,194,95.8763,96.4646,99.4565,95.4545,96.4646
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,56,96.4286,100.0,100.0,96.4912,100.0
+HG002,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,19,100.0,100.0,100.0,100.0,100.0
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,490,92.0408,80.137,96.4523,92.0408,80.137
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,148,92.5676,80.791,95.6522,92.0,80.791
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,54,83.3333,100.0,100.0,83.3333,100.0
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,19,94.7368,90.0,94.7368,94.7368,90.0
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,194,92.268,72.3077,95.6522,91.9192,72.3077
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,56,94.6429,88.8889,97.9592,94.7368,88.8889
+HG002,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,19,100.0,95.0,100.0,100.0,95.0
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,490,92.2449,91.8164,98.0044,92.2449,91.8164
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,148,93.9189,87.037,99.2754,93.3333,87.037
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,54,79.6296,100.0,97.6744,79.6296,100.0
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,19,84.2105,100.0,84.2105,84.2105,100.0
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,194,95.8763,90.4762,99.4565,95.4545,90.4762
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,56,92.8571,100.0,100.0,92.9825,100.0
+HG002,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,19,84.2105,100.0,83.3333,84.2105,100.0
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,486,95.8848,97.3196,98.8889,96.0905,97.5258
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,161,94.4099,98.1132,98.6395,94.5455,98.1132
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,46,93.4783,100.0,100.0,91.6667,100.0
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,19,94.7368,100.0,100.0,94.7368,100.0
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,187,97.861,95.9184,98.9011,96.4103,95.9184
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,61,96.7213,98.3333,100.0,96.7213,98.3333
+HG003,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,12,91.6667,91.6667,91.6667,100.0,100.0
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,486,94.0329,82.0557,96.6667,94.0329,82.0557
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,161,90.0621,84.9162,94.5578,90.303,84.9162
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,46,93.4783,95.2381,97.2222,91.6667,95.6522
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,19,94.7368,100.0,100.0,94.7368,100.0
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,187,96.7914,73.7452,97.2527,95.8974,73.7452
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,61,95.082,92.0635,98.2143,95.082,92.0635
+HG003,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,12,100.0,92.3077,100.0,100.0,92.3077
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,486,93.4156,94.0816,98.0,93.4156,94.0816
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,161,91.9255,90.3614,98.6395,92.1212,90.4762
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,46,89.1304,100.0,100.0,87.5,100.0
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,19,78.9474,100.0,88.2353,78.9474,100.0
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,187,96.2567,93.4673,97.8022,95.3846,93.4673
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,61,96.7213,100.0,100.0,96.7213,100.0
+HG003,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,12,91.6667,100.0,91.6667,91.6667,100.0
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,463,96.5443,98.5106,99.3023,96.5443,98.5106
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,144,98.6111,98.6207,100.0,97.9452,98.6207
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,49,85.7143,100.0,97.561,85.7143,100.0
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,16,93.75,100.0,93.3333,93.75,100.0
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,182,97.2527,97.9167,99.422,96.8586,97.9167
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,55,98.1818,100.0,100.0,98.2456,100.0
+HG004,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,17,100.0,94.4444,100.0,100.0,94.4444
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,463,94.3844,81.1388,97.2093,94.3844,81.1388
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,144,94.4444,84.2424,95.5882,93.8356,84.2424
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,49,87.7551,100.0,100.0,87.7551,100.0
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,16,93.75,93.75,93.3333,93.75,93.75
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,182,94.5055,71.0425,97.1098,94.2408,71.0425
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,55,98.1818,96.6667,100.0,98.2456,96.6667
+HG004,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,17,100.0,89.4737,100.0,100.0,89.4737
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,463,93.9525,92.6078,97.6744,93.9525,92.6078
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,144,95.8333,89.7436,97.7941,95.2055,89.7436
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,49,81.6327,97.561,95.122,81.6327,97.561
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,16,87.5,100.0,86.6667,87.5,100.0
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,182,95.0549,91.0891,98.2659,94.7644,91.0891
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,55,96.3636,100.0,100.0,94.7368,100.0
+HG004,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,17,100.0,94.4444,100.0,100.0,94.4444
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,445,95.2809,97.5113,97.3366,95.2809,97.5113
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,152,96.0526,98.0132,96.4789,96.0784,98.0132
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,47,93.617,100.0,95.122,93.75,100.0
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,93.3333,88.2353,88.2353,93.75
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,165,96.3636,97.0238,99.3548,96.4706,97.0238
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,53,92.4528,96.2264,97.8723,92.4528,96.2264
+HG005,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,11,100.0,100.0,100.0,100.0,100.0
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,445,93.0337,80.5293,95.3995,93.0337,80.5293
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,152,94.0789,84.3931,95.0704,94.1176,84.3931
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,47,85.1064,97.561,87.8049,85.4167,91.1111
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,17,100.0,94.1176,100.0,100.0,94.4444
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,165,94.5455,72.3684,97.4194,94.7059,72.3684
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,53,88.6792,84.2105,93.617,88.6792,84.2105
+HG005,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,11,100.0,84.6154,100.0,100.0,84.6154
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,445,93.0337,92.0879,95.8838,93.0337,92.0879
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,152,94.7368,89.5062,97.1831,94.7712,89.5062
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,47,87.234,97.561,90.2439,85.4167,97.619
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,17,70.5882,100.0,70.5882,70.5882,100.0
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,165,95.7576,92.5287,98.7097,95.8824,92.5287
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,53,90.566,92.5926,95.7447,90.566,92.5926
+HG005,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,11,100.0,91.6667,100.0,100.0,91.6667
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,423,92.6714,95.4654,97.2752,92.6714,95.4654
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,140,94.2857,96.3768,100.0,93.662,96.3768
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,43,86.0465,92.6829,94.1176,84.4444,92.6829
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,21,76.1905,100.0,76.4706,76.1905,100.0
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,159,93.7107,95.092,97.931,93.9024,95.092
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,50,96.0,96.0784,97.619,96.0,96.0784
+HG006,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,423,91.9622,88.0531,97.2752,91.9622,88.0531
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,140,93.5714,91.7808,100.0,93.662,91.7808
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,43,88.3721,95.0,94.1176,86.6667,95.122
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,21,80.9524,100.0,82.3529,80.9524,100.0
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,159,92.4528,82.2581,97.2414,92.6829,82.2581
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,50,92.0,92.1569,97.619,92.0,92.1569
+HG006,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,10,100.0,76.9231,100.0,100.0,76.9231
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,423,89.3617,94.1463,96.7302,89.3617,94.1463
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,140,90.7143,96.2406,99.1597,90.8451,96.2687
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,43,86.0465,97.4359,97.0588,84.4444,97.4359
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,21,71.4286,100.0,76.4706,71.4286,100.0
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,159,91.195,89.881,96.5517,91.4634,89.881
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,50,88.0,97.8261,97.619,88.0,97.8261
+HG006,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,All indels,414,90.8213,97.2152,95.977,90.8213,97.2152
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 1–5 bp,153,92.8105,97.2789,97.6923,92.8105,97.2789
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 6–15 bp,35,74.2857,96.2963,95.4545,74.2857,96.2963
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Insertions 16 bp or more,14,57.1429,100.0,58.3333,57.1429,100.0
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 1–5 bp,157,95.5414,97.5,97.8723,95.092,97.5
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 6–15 bp,47,91.4894,95.6522,97.1429,91.4894,95.6522
+HG007,Agilent SureSelect v7,100,DeepVariant 1.0.0,Deletions 16 bp or more,8,87.5,100.0,87.5,87.5,100.0
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,All indels,414,91.5459,89.5833,96.8391,91.5459,89.5833
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 1–5 bp,153,91.5033,90.9677,96.9231,91.5033,90.9677
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 6–15 bp,35,80.0,100.0,100.0,80.0,100.0
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Insertions 16 bp or more,14,78.5714,100.0,83.3333,78.5714,100.0
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 1–5 bp,157,95.5414,83.871,97.8723,95.092,83.871
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 6–15 bp,47,91.4894,97.7778,97.1429,91.4894,97.7778
+HG007,Agilent SureSelect v7,100,GATK4 4.1.8.0,Deletions 16 bp or more,8,87.5,100.0,87.5,87.5,100.0
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,All indels,414,88.6473,94.6701,96.5517,88.6473,94.6701
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 1–5 bp,153,90.8497,97.8873,97.6923,90.8497,97.8873
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 6–15 bp,35,77.1429,100.0,100.0,77.1429,100.0
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Insertions 16 bp or more,14,64.2857,100.0,66.6667,64.2857,100.0
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 1–5 bp,157,91.7197,89.759,97.8723,91.411,89.759
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 6–15 bp,47,87.234,97.6744,97.1429,87.234,97.6744
+HG007,Agilent SureSelect v7,100,Strelka2 2.9.10,Deletions 16 bp or more,8,87.5,100.0,87.5,87.5,100.0
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,466,93.7768,97.1429,98.8235,93.7768,97.1429
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,175,94.2857,96.5116,99.3789,94.3503,96.5116
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,38,81.5789,100.0,93.3333,81.5789,100.0
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,12,91.6667,100.0,100.0,91.6667,100.0
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,184,96.1957,96.2766,99.422,96.2963,96.2766
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,40,92.5,100.0,100.0,92.5,100.0
+HG001,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,490,94.4898,97.9296,99.3182,94.4898,97.9296
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,148,95.9459,97.3154,99.2754,95.3333,97.3154
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,54,81.4815,100.0,100.0,81.4815,100.0
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,19,94.7368,100.0,94.7368,94.7368,100.0
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,194,95.8763,96.9543,99.4475,95.4545,96.9543
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,56,96.4286,100.0,100.0,96.4912,100.0
+HG002,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,19,100.0,100.0,100.0,100.0,100.0
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,486,94.856,97.286,98.1941,94.856,97.286
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,161,93.1677,97.4684,98.6207,93.3333,97.4684
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,46,93.4783,100.0,100.0,91.6667,100.0
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,19,84.2105,100.0,88.2353,84.2105,100.0
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,187,96.7914,95.8549,97.7778,95.3846,95.8549
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,61,96.7213,98.3333,100.0,96.7213,98.3333
+HG003,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,12,100.0,100.0,100.0,100.0,100.0
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,463,95.4644,97.6496,99.2823,95.4644,97.6496
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,144,98.6111,97.2789,100.0,97.9452,97.2789
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,49,83.6735,100.0,97.3684,83.6735,100.0
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,16,93.75,100.0,93.3333,93.75,100.0
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,182,95.6044,96.8421,99.4083,95.288,96.8421
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,55,96.3636,100.0,100.0,96.4912,100.0
+HG004,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,17,100.0,94.4444,100.0,100.0,94.4444
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,445,94.8315,97.2789,97.5248,94.8315,97.2789
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,152,96.7105,96.7532,97.8723,96.732,96.7532
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,47,91.4894,100.0,95.0,91.6667,100.0
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,17,82.3529,92.8571,82.3529,82.3529,93.3333
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,165,96.3636,97.619,99.3464,95.8824,97.619
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,53,90.566,96.0784,97.619,90.566,96.0784
+HG005,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,11,100.0,100.0,100.0,100.0,100.0
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,423,91.7258,94.964,97.4359,91.7258,94.964
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,140,92.8571,96.3235,100.0,92.2535,96.3235
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,43,83.7209,92.5,93.75,82.2222,92.5
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,21,76.1905,100.0,81.25,76.1905,100.0
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,159,93.7107,94.5122,97.8873,93.9024,94.5122
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,50,94.0,96.0,97.3684,94.0,96.0
+HG006,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,83.3333,100.0,100.0,83.3333
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,All indels,414,89.372,96.1832,96.0123,89.372,96.1832
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 1–5 bp,153,92.1569,97.2603,97.541,92.1569,97.2603
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 6–15 bp,35,71.4286,92.5926,95.0,71.4286,92.5926
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Insertions 16 bp or more,14,57.1429,100.0,63.6364,57.1429,100.0
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 1–5 bp,157,94.2675,96.8553,97.7444,93.865,96.8553
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 6–15 bp,47,87.234,91.3043,96.9697,87.234,91.3043
+HG007,Agilent SureSelect v7,75,DeepVariant 1.0.0,Deletions 16 bp or more,8,87.5,100.0,85.7143,87.5,100.0
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,466,94.4206,97.5664,99.4975,94.4206,97.5664
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,175,94.2857,98.2036,100.0,93.7853,98.2036
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,38,84.2105,96.9697,96.5517,84.2105,96.9697
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,12,91.6667,100.0,100.0,91.6667,100.0
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,184,97.8261,96.2963,100.0,97.8836,96.2963
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,40,90.0,100.0,100.0,90.0,100.0
+HG001,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,490,93.8776,96.3489,98.8152,93.8776,96.3489
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,148,95.2703,96.7105,99.2481,94.6667,96.7105
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,54,77.7778,97.619,97.2973,77.7778,97.6744
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,19,89.4737,100.0,88.8889,89.4737,100.0
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,194,96.3918,95.122,99.4286,95.9596,95.122
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,56,96.4286,98.2456,100.0,94.7368,98.2456
+HG002,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,19,100.0,95.0,100.0,100.0,95.0
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,486,94.2387,96.8944,98.0861,94.2387,96.8944
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,161,92.5466,95.679,98.5612,92.7273,95.679
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,46,91.3043,97.5,100.0,89.5833,97.7273
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,19,84.2105,100.0,87.5,84.2105,100.0
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,187,96.2567,96.8912,97.7143,94.8718,96.8912
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,61,96.7213,98.3333,100.0,96.7213,98.3333
+HG003,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,12,100.0,100.0,100.0,100.0,100.0
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,463,95.0324,97.4304,99.005,95.0324,97.4304
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,144,96.5278,96.5517,98.4496,95.8904,96.5517
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,49,83.6735,100.0,97.2973,83.6735,100.0
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,16,93.75,100.0,93.3333,93.75,100.0
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,182,96.1538,96.3542,100.0,95.8115,96.3542
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,55,96.3636,100.0,100.0,96.4912,100.0
+HG004,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,17,100.0,100.0,100.0,100.0,100.0
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,445,94.6067,97.0522,97.7099,94.6067,97.0522
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,152,95.3947,97.351,97.0803,95.4248,97.351
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,47,91.4894,97.7273,97.5,91.6667,97.7778
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,165,95.1515,96.4286,98.6577,95.2941,96.4286
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,53,92.4528,96.1538,97.4359,92.4528,96.1538
+HG005,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,11,100.0,100.0,100.0,100.0,100.0
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,423,90.0709,93.5252,98.0769,90.0709,93.5252
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,140,91.4286,93.4307,100.0,90.8451,93.4307
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,43,83.7209,95.0,92.5926,82.2222,95.0
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,21,71.4286,100.0,83.3333,71.4286,100.0
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,159,92.4528,92.7711,99.2593,92.6829,92.7711
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,50,90.0,95.8333,96.6667,90.0,95.8333
+HG006,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,83.3333,100.0,100.0,83.3333
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,All indels,414,88.6473,95.1777,95.6081,88.6473,95.1777
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 1–5 bp,153,90.8497,95.2381,96.5217,90.8497,95.2381
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 6–15 bp,35,68.5714,96.0,93.3333,68.5714,96.0
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Insertions 16 bp or more,14,64.2857,100.0,77.7778,64.2857,100.0
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 1–5 bp,157,94.2675,94.4785,97.5,93.865,94.4785
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 6–15 bp,47,87.234,95.4545,96.6667,87.234,95.4545
+HG007,Agilent SureSelect v7,50,DeepVariant 1.0.0,Deletions 16 bp or more,8,75.0,100.0,71.4286,75.0,100.0
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,374,87.7005,98.5075,97.1787,87.7005,98.5075
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,136,86.0294,97.5,98.1651,85.5072,97.5
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,35,80.0,100.0,96.4286,80.0,100.0
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,10,80.0,100.0,88.8889,80.0,100.0
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,141,90.0709,100.0,98.4252,90.2778,100.0
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,37,91.8919,94.4444,93.75,91.8919,94.4444
+HG001,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,15,93.3333,100.0,92.8571,93.3333,100.0
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,374,86.8984,84.949,96.5517,86.8984,84.949
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,136,82.3529,88.4615,94.4954,81.8841,88.4615
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,35,77.1429,87.0968,92.8571,77.1429,87.0968
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,10,90.0,81.8182,100.0,90.0,81.8182
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,141,90.0709,79.0419,98.4252,90.2778,79.0419
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,37,94.5946,92.1053,96.875,94.5946,92.1053
+HG001,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,15,100.0,100.0,100.0,100.0,100.0
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,All indels,374,86.631,94.2197,97.8056,86.631,94.2197
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,136,83.0882,90.4,98.1651,82.6087,90.4
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,35,80.0,100.0,96.4286,80.0,100.0
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,10,70.0,100.0,77.7778,70.0,100.0
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,141,90.7801,94.2029,100.0,90.9722,94.2029
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,37,91.8919,100.0,96.875,91.8919,100.0
+HG001,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,15,93.3333,100.0,92.8571,93.3333,100.0
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,398,89.196,98.0926,99.4203,89.196,98.0926
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,111,89.1892,99.0196,100.0,89.2857,99.0196
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,47,80.8511,97.3684,97.2222,80.8511,97.4359
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,17,94.1176,100.0,100.0,94.1176,100.0
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,155,87.7419,96.5035,99.2481,87.8205,96.5035
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.1538,100.0
+HG002,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,17,100.0,100.0,100.0,100.0,100.0
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,398,86.9347,81.0811,96.5217,86.9347,81.0811
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,111,84.6847,84.7458,95.7895,84.8214,84.7458
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,47,80.8511,97.3684,97.2222,80.8511,97.4359
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,17,94.1176,100.0,100.0,94.1176,100.0
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,155,85.8065,70.7071,95.4887,85.8974,70.7071
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,51,94.1176,89.2857,97.9592,94.2308,89.2857
+HG002,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,17,100.0,94.4444,100.0,100.0,94.4444
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,All indels,398,86.1809,94.0541,97.1014,86.1809,94.0541
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,111,87.3874,90.0,98.9474,87.5,90.0
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,47,74.4681,100.0,94.4444,74.4681,100.0
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,17,88.2353,100.0,93.3333,88.2353,100.0
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,155,87.0968,93.1973,99.2481,87.1795,93.1973
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,51,92.1569,100.0,95.9184,92.3077,100.0
+HG002,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,17,82.3529,92.8571,82.3529,82.3529,92.8571
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,381,89.5013,98.5795,99.0937,89.7638,98.8636
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,119,87.395,98.1651,100.0,88.4298,99.0826
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,38,81.5789,100.0,96.7742,80.0,100.0
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,100.0,100.0,88.2353,100.0
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,141,90.7801,97.7778,99.2,91.0345,97.7778
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,56,96.4286,100.0,100.0,96.4286,100.0
+HG003,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,10,90.0,100.0,90.0,90.0,100.0
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,381,88.189,83.4532,98.4894,88.189,83.4532
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,119,84.0336,84.5528,97.9592,84.2975,84.5528
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,38,84.2105,100.0,100.0,82.5,100.0
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,17,88.2353,93.75,100.0,88.2353,93.75
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,141,88.6525,74.8603,97.6,88.9655,74.8603
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,56,96.4286,96.4286,100.0,96.4286,96.4286
+HG003,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,10,100.0,83.3333,100.0,100.0,83.3333
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,All indels,381,87.1391,94.382,98.4894,87.1391,94.382
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,119,84.0336,90.991,98.9796,84.2975,91.0714
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,38,81.5789,100.0,100.0,80.0,100.0
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,17,76.4706,100.0,85.7143,76.4706,100.0
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,141,88.6525,94.1176,99.2,88.9655,94.1176
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,56,94.6429,96.3636,98.1132,94.6429,96.3636
+HG003,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,387,92.2481,99.1914,99.1379,92.2481,99.1914
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,111,89.1892,99.0099,98.9583,88.4956,99.0099
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,42,85.7143,100.0,97.1429,85.7143,100.0
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,14,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,153,93.4641,99.3333,99.2857,93.038,99.3333
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.2264,100.0
+HG004,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,16,100.0,94.1176,100.0,100.0,94.1176
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,387,90.4393,81.1947,97.4138,90.4393,81.1947
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,111,85.5856,79.2,94.7917,84.9558,79.2
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,42,85.7143,90.0,97.1429,85.7143,90.0
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,14,100.0,82.3529,100.0,100.0,82.3529
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,153,91.5033,76.4103,97.8571,91.1392,76.4103
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,51,96.0784,94.6429,100.0,96.2264,94.6429
+HG004,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,16,100.0,84.2105,100.0,100.0,84.2105
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,All indels,387,89.4057,93.9791,97.1264,89.4057,93.9791
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,111,87.3874,89.1892,96.875,86.7257,89.1892
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,42,78.5714,100.0,94.2857,78.5714,100.0
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,14,78.5714,100.0,76.9231,78.5714,100.0
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,153,91.5033,93.6306,98.5714,91.1392,93.6306
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.2264,100.0
+HG004,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,16,100.0,94.1176,100.0,100.0,94.1176
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,365,90.6849,98.2558,97.006,90.6849,98.2558
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,112,89.2857,98.0583,96.9697,89.3805,98.0583
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,43,86.0465,100.0,94.8718,86.3636,100.0
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,15,86.6667,92.3077,86.6667,86.6667,92.8571
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,135,91.8519,100.0,98.3871,92.1429,100.0
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,50,94.0,94.1176,97.8723,94.0,94.1176
+HG005,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,365,87.9452,81.9951,94.3114,87.9452,81.9951
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,112,83.0357,83.7607,90.9091,83.1858,83.7607
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,43,81.3953,94.5946,89.7436,81.8182,92.3077
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,15,93.3333,92.8571,93.3333,93.3333,93.3333
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,135,91.8519,75.8427,98.3871,92.1429,75.8427
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,50,90.0,83.6364,93.617,90.0,83.6364
+HG005,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,All indels,365,89.3151,94.8424,96.1078,89.3151,94.8424
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,112,87.5,93.3333,95.9596,87.6106,93.3962
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,43,81.3953,97.2973,89.7436,81.8182,97.2973
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,15,86.6667,100.0,86.6667,86.6667,100.0
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,135,91.1111,93.3333,98.3871,91.4286,93.3333
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,50,94.0,98.0,97.8723,94.0,98.0
+HG005,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,355,91.5493,97.9351,98.1308,91.5493,97.9351
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,105,89.5238,97.9592,100.0,89.7196,97.9592
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,43,88.3721,100.0,94.8718,88.8889,100.0
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,132,91.6667,98.4496,98.3333,91.9708,98.4496
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,48,95.8333,95.8333,97.8261,95.8333,95.8333
+HG006,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,355,89.8592,82.75,95.6386,89.8592,82.75
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,105,85.7143,79.661,95.5056,85.9813,79.661
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,43,83.7209,92.5,87.1795,84.4444,90.4762
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,132,91.6667,76.9231,97.5,91.9708,76.9231
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,48,95.8333,95.8333,97.8261,95.8333,95.8333
+HG006,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,All indels,355,89.2958,92.8367,96.8847,89.2958,92.8367
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,105,86.6667,90.2913,98.8764,86.9159,90.2913
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,43,83.7209,97.2222,92.3077,84.4444,97.4359
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,17,88.2353,100.0,88.2353,88.2353,100.0
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,132,90.9091,91.3043,97.5,91.2409,91.3043
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,48,93.75,97.8261,97.8261,93.75,97.8261
+HG006,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,All indels,336,90.7738,98.4127,96.4516,90.7738,98.4127
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,109,87.156,96.9388,96.8085,87.156,96.9388
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,32,87.5,100.0,96.4286,87.5,100.0
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,13,84.6154,100.0,84.6154,84.6154,100.0
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,130,93.8462,99.2188,97.5806,94.0741,99.2188
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,44,95.4545,100.0,97.6744,95.4545,100.0
+HG007,IDT xGen Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,8,87.5,87.5,87.5,87.5,87.5
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,All indels,336,89.2857,80.8901,94.8387,89.2857,80.8901
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,109,86.2385,86.4865,95.7447,86.2385,86.4865
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,32,90.625,96.6667,100.0,90.625,96.6667
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,13,84.6154,84.6154,84.6154,84.6154,84.6154
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,130,90.7692,72.2543,94.3548,91.1111,72.2543
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,44,93.1818,87.234,95.3488,93.1818,87.234
+HG007,IDT xGen Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,8,87.5,87.5,87.5,87.5,87.5
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,All indels,336,90.4762,93.3535,97.0968,90.4762,93.3535
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,109,87.156,92.233,98.9362,87.156,92.233
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,32,87.5,93.3333,96.4286,87.5,93.3333
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,13,84.6154,91.6667,84.6154,84.6154,91.6667
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,130,93.0769,94.0299,97.5806,93.3333,94.0299
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,44,95.4545,95.4545,97.6744,95.4545,95.4545
+HG007,IDT xGen Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,8,87.5,87.5,87.5,87.5,87.5
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,374,86.0963,97.8852,96.8051,86.0963,97.8852
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,136,83.0882,96.5812,97.2222,82.6087,96.5812
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,35,80.0,100.0,96.4286,80.0,100.0
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,10,80.0,100.0,88.8889,80.0,100.0
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,141,89.3617,99.2248,97.619,89.5833,99.2248
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,37,89.1892,94.2857,96.4286,89.1892,94.2857
+HG001,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,15,93.3333,100.0,92.8571,93.3333,100.0
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,398,88.9447,97.5543,99.4083,88.9447,97.5543
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,111,88.2883,97.0874,98.9247,88.3929,97.0874
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,47,80.8511,100.0,100.0,80.8511,100.0
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,17,94.1176,100.0,100.0,94.1176,100.0
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,155,87.7419,97.1831,99.2424,87.8205,97.1831
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.1538,100.0
+HG002,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,17,100.0,89.4737,100.0,100.0,89.4737
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,381,88.9764,97.7208,99.3865,89.2388,98.0057
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,119,87.395,98.1481,100.0,88.4298,99.0741
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,38,81.5789,100.0,96.7742,80.0,100.0
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,100.0,100.0,88.2353,100.0
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,141,89.3617,96.2687,99.1803,89.6552,96.2687
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,56,94.6429,98.1481,100.0,94.6429,98.1481
+HG003,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,387,92.2481,98.6595,99.1124,92.2481,98.6595
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,111,90.0901,97.1154,100.0,89.3805,97.1154
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,42,85.7143,100.0,97.0588,85.7143,100.0
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,14,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,153,92.8105,98.6667,98.5507,92.4051,98.6667
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.2264,100.0
+HG004,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,16,100.0,100.0,100.0,100.0,100.0
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,365,90.411,98.538,96.6463,90.411,98.538
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,112,89.2857,98.0583,96.9072,89.3805,98.0583
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,43,83.7209,100.0,91.8919,84.0909,100.0
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,15,93.3333,100.0,93.3333,93.3333,100.0
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,135,91.1111,99.2308,97.561,91.4286,99.2308
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,50,94.0,96.0,97.8261,94.0,96.0
+HG005,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,355,90.9859,97.0588,97.7778,90.9859,97.0588
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,105,89.5238,97.9592,100.0,89.7196,97.9592
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,43,83.7209,94.8718,92.3077,84.4444,95.0
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,17,94.1176,100.0,94.1176,94.1176,100.0
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,132,91.6667,97.6923,98.3051,91.9708,97.6923
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,48,95.8333,95.8333,97.8261,95.8333,95.8333
+HG006,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,All indels,336,90.4762,98.0952,96.7213,90.4762,98.0952
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,109,86.2385,97.9167,97.8261,86.2385,97.9167
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,32,87.5,100.0,96.4286,87.5,100.0
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,13,84.6154,100.0,84.6154,84.6154,100.0
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,130,93.8462,98.4496,97.5207,94.0741,98.4496
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,44,95.4545,97.6744,97.6744,95.4545,97.6744
+HG007,IDT xGen Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,8,87.5,87.5,87.5,87.5,87.5
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,374,86.8984,96.1765,98.6395,86.8984,96.1765
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,136,83.8235,96.6102,99.0099,83.3333,96.6102
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,35,80.0,100.0,100.0,80.0,100.0
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,10,80.0,100.0,87.5,80.0,100.0
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,141,90.7801,95.5882,99.1525,90.9722,95.5882
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,37,86.4865,91.4286,96.4286,86.4865,91.4286
+HG001,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,15,100.0,100.0,100.0,100.0,100.0
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,398,88.191,97.8022,99.3651,88.191,97.8022
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,111,88.2883,98.0392,100.0,88.3929,98.0392
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,47,76.5957,100.0,100.0,76.5957,100.0
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,100.0,100.0,88.2353,100.0
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,155,88.3871,95.8621,99.2126,88.4615,95.8621
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,100.0,100.0,96.1538,100.0
+HG002,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,17,94.1176,100.0,93.75,94.1176,100.0
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,381,89.2388,98.5673,99.6774,89.2388,98.5673
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,119,88.2353,98.1651,100.0,88.4298,98.1651
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,38,81.5789,100.0,100.0,80.0,100.0
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,100.0,100.0,88.2353,100.0
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,141,88.6525,97.7099,99.1453,88.9655,97.7099
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,56,96.4286,100.0,100.0,96.4286,100.0
+HG003,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,387,91.4729,97.8552,99.6979,91.4729,97.8552
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,111,89.1892,97.0874,100.0,88.4956,97.0874
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,42,85.7143,100.0,100.0,85.7143,100.0
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,14,100.0,100.0,100.0,100.0,100.0
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,153,92.1569,98.0,99.2537,91.7722,98.0
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,51,96.0784,98.1481,100.0,96.2264,98.1481
+HG004,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,16,93.75,93.75,100.0,93.75,93.75
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,365,89.3151,97.654,96.7638,89.3151,97.654
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,112,86.6071,96.0784,96.7742,86.7257,96.0784
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,43,86.0465,97.3684,94.5946,86.3636,97.4359
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,15,86.6667,100.0,86.6667,86.6667,100.0
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,135,90.3704,99.2248,98.2143,90.7143,99.2248
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,50,94.0,96.0,97.619,94.0,96.0
+HG005,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,100.0,100.0,100.0,100.0
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,355,90.4225,97.0588,98.3819,90.4225,97.0588
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,105,88.5714,96.0,100.0,88.785,96.0
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,43,86.0465,100.0,94.8718,86.6667,100.0
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,17,88.2353,92.8571,93.75,88.2353,93.75
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,132,91.6667,98.4615,99.1304,91.9708,98.4615
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,48,93.75,95.7447,97.8261,93.75,95.7447
+HG006,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,10,100.0,90.9091,100.0,100.0,90.9091
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,All indels,336,89.881,95.6656,96.9178,89.881,95.6656
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,109,85.3211,94.9495,97.7528,85.3211,94.9495
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,32,87.5,96.5517,96.2963,87.5,96.5517
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,13,76.9231,100.0,90.9091,76.9231,100.0
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,130,93.8462,95.5224,97.3684,94.0741,95.5224
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,44,95.4545,97.6744,97.6744,95.4545,97.6744
+HG007,IDT xGen Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,8,87.5,87.5,87.5,87.5,87.5
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,All indels,1591,94.6574,97.5812,98.0636,94.6574,97.5175
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,669,94.1704,97.0948,97.7049,93.9259,96.9419
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,88,85.2273,98.6842,93.0556,85.3933,98.7013
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,25,84.0,100.0,90.4762,84.0,100.0
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,693,97.114,98.3003,99.2248,97.0297,98.1612
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,93,91.3978,94.5055,98.7013,91.3978,94.5055
+HG001,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,23,95.6522,95.6522,95.2381,95.6522,95.6522
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,All indels,1591,90.0063,75.9375,93.4302,90.0063,75.8333
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,669,87.4439,78.8282,91.4754,87.2593,78.5619
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,88,89.7727,95.1807,94.4444,89.8876,95.2381
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,25,80.0,83.3333,85.7143,80.0,83.3333
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,693,92.3521,69.8514,94.7287,91.9378,69.8514
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,93,91.3978,88.6598,97.4026,91.3978,88.6598
+HG001,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,23,100.0,100.0,100.0,100.0,100.0
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,All indels,1591,91.0119,87.627,95.8506,91.0748,87.627
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,669,89.5366,85.9599,94.5902,89.4815,85.98
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,88,85.2273,100.0,95.8333,85.3933,100.0
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,25,76.0,100.0,80.9524,76.0,100.0
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,693,93.9394,86.2694,97.5194,93.7765,86.2694
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,93,89.2473,97.6744,97.4026,89.2473,97.6744
+HG001,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,23,91.3043,95.4545,90.4762,91.3043,95.4545
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,All indels,1781,92.1392,95.7216,97.1087,92.2515,95.7787
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,712,93.2584,96.3121,96.9136,92.6897,96.1702
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,116,78.4483,97.7273,92.2222,77.7778,97.8261
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,34,85.2941,100.0,96.4286,85.2941,100.0
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,784,94.2602,95.375,98.0337,94.368,95.625
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,104,87.5,95.0,98.8095,87.7358,95.0
+HG002,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,31,87.0968,83.871,89.6552,87.0968,83.871
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,All indels,1781,88.6581,75.5814,93.2118,88.6581,75.5814
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,712,88.9045,81.5789,92.284,88.8276,81.5789
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,116,78.4483,96.6292,90.0,77.7778,96.8085
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,34,79.4118,87.0968,82.1429,79.4118,87.0968
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,784,90.051,67.031,93.9607,89.9875,67.031
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,104,88.4615,93.1373,98.8095,88.6792,93.1373
+HG002,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,31,96.7742,93.75,100.0,96.7742,93.75
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,All indels,1781,89.6126,86.6845,95.7888,89.6687,86.738
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,712,91.4326,87.1353,96.2963,90.8966,87.1693
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,116,75.8621,97.7011,90.0,75.2137,97.7528
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,34,61.7647,100.0,71.4286,61.7647,100.0
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,784,92.0918,83.3521,97.0506,91.99,83.4646
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,104,84.6154,100.0,98.8095,84.9057,100.0
+HG002,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,31,83.871,92.5926,86.2069,83.871,92.5926
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,All indels,1492,93.3646,96.2034,97.9259,93.3646,96.1356
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,624,93.75,96.3993,97.6991,93.6204,96.2357
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,87,79.3103,95.8904,92.5373,78.6517,95.8904
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,32,84.375,100.0,100.0,84.375,100.0
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,636,96.0692,95.8841,98.8391,95.6989,95.8841
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,98,87.7551,96.7742,96.2963,87.8788,96.7742
+HG006,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,15,100.0,93.75,100.0,100.0,93.75
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,All indels,1492,88.2708,69.5361,92.2963,88.2038,69.3814
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,624,86.2179,77.0538,89.9115,86.2839,76.9122
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,87,78.1609,93.1507,89.5522,77.5281,90.7895
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,32,81.25,80.6452,95.4545,81.25,81.25
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,636,91.3522,59.6249,93.864,90.937,59.4274
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,98,90.8163,93.0,97.5309,89.899,93.0
+HG006,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,15,100.0,88.2353,100.0,100.0,88.2353
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,All indels,1492,89.8794,83.7638,95.9259,89.8794,83.7638
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,624,89.7436,84.6154,95.3982,89.6332,84.6154
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,87,79.3103,100.0,95.5224,78.6517,100.0
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,32,71.875,95.8333,86.3636,71.875,95.8333
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,636,92.9245,79.3464,96.6833,92.3195,79.3464
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,98,84.6939,97.7528,96.2963,84.8485,97.7528
+HG006,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,15,100.0,93.75,100.0,100.0,93.75
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,All indels,1460,92.6027,96.7133,97.8047,92.6027,96.7133
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 1–5 bp,633,93.6809,96.7794,98.2877,93.7008,96.7794
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 6–15 bp,79,81.0127,100.0,96.6667,80.0,100.0
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Insertions 16 bp or more,29,75.8621,95.6522,85.7143,75.8621,95.6522
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 1–5 bp,613,94.7798,96.64,98.4127,94.4444,96.64
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 6–15 bp,89,86.5169,96.2963,95.8904,86.5169,96.2963
+HG007,Illumina TruSeq Exome,100,DeepVariant 1.0.0,Deletions 16 bp or more,17,88.2353,88.2353,87.5,88.2353,88.2353
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,All indels,1460,88.2192,70.1382,93.1113,88.2192,70.085
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 1–5 bp,633,87.6777,79.3785,91.7808,87.7165,79.2373
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 6–15 bp,79,79.7468,91.3043,98.3333,78.75,91.3043
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Insertions 16 bp or more,29,79.3103,88.4615,90.4762,79.3103,88.4615
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 1–5 bp,613,90.7015,59.4872,94.0035,90.4762,59.4872
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 6–15 bp,89,85.3933,91.6667,94.5205,85.3933,91.6667
+HG007,Illumina TruSeq Exome,100,GATK4 4.1.8.0,Deletions 16 bp or more,17,88.2353,75.0,87.5,88.2353,75.0
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,All indels,1460,89.863,84.474,95.6851,89.863,84.474
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 1–5 bp,633,90.9953,86.5471,95.7192,91.0236,86.5471
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 6–15 bp,79,81.0127,100.0,100.0,80.0,100.0
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Insertions 16 bp or more,29,65.5172,95.0,71.4286,65.5172,95.0
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 1–5 bp,613,92.1697,79.5362,96.4727,91.9048,79.5362
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 6–15 bp,89,83.1461,96.1538,95.8904,83.1461,96.1538
+HG007,Illumina TruSeq Exome,100,Strelka2 2.9.10,Deletions 16 bp or more,17,82.3529,93.3333,81.25,82.3529,93.3333
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1591,94.2803,96.7619,97.82,94.2803,96.6984
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,669,93.423,96.0366,97.3422,93.1852,95.8841
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,88,85.2273,98.6842,91.3043,85.3933,98.7013
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,25,80.0,100.0,85.7143,80.0,100.0
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,693,96.8254,97.3164,99.2101,96.6054,97.1791
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,93,92.4731,95.6044,98.6842,92.4731,95.6044
+HG001,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,23,100.0,95.8333,100.0,100.0,95.8333
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1591,89.5663,75.9162,93.1786,89.5663,75.8115
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,669,87.7429,79.8116,92.0266,87.5556,79.5424
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,88,86.3636,95.0,91.3043,86.5169,95.0617
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,25,76.0,86.3636,80.9524,76.0,86.3636
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,693,91.4863,68.9218,93.9968,91.2306,68.9218
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,93,92.4731,90.625,98.6842,92.4731,90.625
+HG001,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,23,100.0,100.0,100.0,100.0,100.0
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1591,90.8234,87.0161,96.0619,90.8234,87.0161
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,669,89.5366,85.3276,94.8505,89.1852,85.3276
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,88,81.8182,98.6486,94.2029,82.0225,98.6486
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,25,76.0,100.0,80.9524,76.0,100.0
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,693,93.9394,85.4756,97.6303,93.6351,85.4756
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,93,87.0968,98.7952,97.3684,87.0968,98.7952
+HG001,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,23,100.0,100.0,100.0,100.0,100.0
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1781,92.1392,95.5732,97.1374,92.1954,95.5732
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,712,93.118,96.3225,96.8992,92.5517,96.181
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,116,77.5862,94.4444,92.1348,76.9231,94.6809
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,34,85.2941,100.0,96.4286,85.2941,100.0
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,784,94.5153,95.2854,98.1429,94.368,95.4094
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,104,87.5,95.0,98.7654,87.7358,95.0
+HG002,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,31,87.0968,86.6667,89.6552,87.0968,86.6667
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1781,88.6019,75.3247,93.3842,88.6019,75.3247
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,712,89.0449,82.0126,92.7132,88.9655,82.0126
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,116,77.5862,96.5909,89.8876,76.9231,96.7742
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,34,79.4118,81.8182,82.1429,79.4118,81.8182
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,784,89.9235,66.3957,94.0,89.8623,66.3957
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,104,88.4615,94.0594,98.7654,88.6792,94.0594
+HG002,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,31,96.7742,93.75,100.0,96.7742,93.75
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1781,89.2195,86.7276,95.6743,89.3318,86.835
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,712,90.8708,88.0215,96.124,90.6207,88.0697
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,116,75.8621,98.8235,91.0112,75.2137,98.8636
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,34,61.7647,100.0,71.4286,61.7647,100.0
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,784,91.8367,82.5698,96.7143,91.8648,82.7933
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,104,83.6538,100.0,100.0,83.9623,100.0
+HG002,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,31,83.871,96.1538,86.2069,83.871,96.1538
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1648,92.9005,94.6028,97.6891,92.9005,94.5421
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,684,94.0058,94.6763,97.8512,93.6782,94.5324
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,91,74.7253,92.7536,93.4426,74.1935,93.2432
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,31,80.6452,96.1538,84.0,80.6452,96.1538
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,729,94.6502,94.5187,98.151,93.9107,94.5187
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,89,93.2584,96.5517,100.0,92.2222,96.5517
+HG003,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,24,91.6667,91.6667,100.0,91.6667,91.6667
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1648,88.1068,74.6479,92.507,88.1675,74.6982
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,684,86.6959,79.1667,90.7438,86.7816,79.1667
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,91,74.7253,95.3846,95.082,74.1935,93.2432
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,31,90.3226,96.5517,96.0,90.3226,96.5517
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,729,89.9863,66.8312,92.9122,89.4452,66.9299
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,89,95.5056,98.8636,100.0,95.5556,98.8636
+HG003,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,24,91.6667,88.0,95.0,91.6667,88.0
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1648,89.0777,85.4274,95.5882,89.199,85.4848
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,684,88.8889,86.9688,95.0413,89.0805,86.9565
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,91,72.5275,95.5882,95.082,70.9677,95.6522
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,31,77.4194,100.0,80.0,77.4194,100.0
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,729,92.4554,81.4421,96.7643,91.8809,81.5603
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,89,85.3933,100.0,97.0588,84.4444,100.0
+HG003,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,24,83.3333,90.9091,90.0,83.3333,90.9091
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1703,92.0141,95.2128,96.5379,92.0728,95.2128
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,700,92.7143,94.5402,96.5024,91.8768,94.5402
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,106,77.3585,93.9024,90.6667,76.6355,94.2529
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,28,82.1429,100.0,82.6087,82.1429,100.0
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,733,93.9973,95.1187,97.4281,93.617,94.9868
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,100,91.0,99.0,98.7805,92.233,100.0
+HG004,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,36,91.6667,100.0,96.875,91.6667,100.0
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1703,88.256,74.4937,92.4767,88.3147,74.4937
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,700,87.2857,78.834,91.256,86.8347,78.834
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,106,83.0189,93.2584,93.3333,82.243,92.7083
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,28,89.2857,92.3077,91.3043,89.2857,92.3077
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,733,89.4952,66.5695,92.7383,89.3617,66.4723
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,100,90.0,91.5888,97.561,91.2621,92.5234
+HG004,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,36,91.6667,97.0588,96.875,91.6667,97.0588
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1703,88.5496,86.9859,94.6738,88.5496,86.9859
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,700,89.5714,87.656,94.5946,89.0756,87.7072
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,106,73.5849,97.4026,90.6667,72.8972,97.5
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,28,75.0,100.0,78.2609,75.0,100.0
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,733,90.5866,83.6562,95.764,90.4255,83.6562
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,100,86.0,95.8763,95.122,86.4078,95.8763
+HG004,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,36,88.8889,96.9697,93.75,88.8889,96.9697
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1477,92.8233,97.4755,98.4351,92.8233,97.4755
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,596,93.7919,97.9167,99.0215,93.5108,97.9167
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,99,79.798,96.25,92.8571,80.0,96.3855
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,35,71.4286,100.0,82.7586,71.4286,100.0
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,627,96.0128,97.6266,99.4755,95.9055,97.6266
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,101,87.1287,94.7368,97.5,87.1287,94.7368
+HG005,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,19,94.7368,94.7368,100.0,94.7368,94.7368
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1477,89.6412,82.206,95.2269,89.6412,82.206
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,596,88.9262,84.3014,94.5205,88.6855,84.3014
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,99,74.7475,94.7368,91.4286,75.0,93.75
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,35,74.2857,83.3333,79.3103,74.2857,83.871
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,627,94.2584,78.6358,97.3776,94.1732,78.6358
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,101,85.1485,86.1386,93.75,85.1485,86.1386
+HG005,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,19,89.4737,85.0,93.75,89.4737,85.0
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1477,88.6933,92.3077,96.5571,88.6933,92.3077
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,596,88.7584,92.4825,97.0646,88.5191,92.3478
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,99,69.697,97.1429,90.0,69.0,97.1831
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,35,54.2857,95.0,62.069,54.2857,95.0
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,627,94.5774,91.4894,98.951,94.1732,91.4894
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,101,84.1584,94.5652,96.25,84.1584,94.5652
+HG005,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,19,78.9474,83.3333,87.5,78.9474,83.3333
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1492,92.8284,95.3535,98.1089,92.9625,95.4882
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,624,92.6282,94.9511,97.6577,92.6635,95.114
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,87,80.4598,97.2603,95.3846,79.7753,97.2603
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,32,84.375,100.0,100.0,84.375,100.0
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,636,96.0692,95.4751,98.9882,95.6989,95.4751
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,98,86.7347,95.6989,96.1538,86.8687,95.6989
+HG006,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,15,93.3333,87.5,100.0,100.0,93.75
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1492,87.4665,69.0834,92.1331,87.4665,69.0316
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,624,85.5769,76.2376,90.4505,85.8054,76.3791
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,87,75.8621,91.6667,87.6923,75.2809,90.5405
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,32,81.25,78.125,95.2381,81.25,78.7879
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,636,90.7233,59.5618,93.4233,90.0154,59.3625
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,98,88.7755,91.9192,96.1538,87.8788,91.9192
+HG006,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,15,100.0,88.2353,100.0,100.0,88.2353
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1492,89.008,84.1022,95.9909,89.008,84.1022
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,624,88.4615,84.4275,95.6757,88.3573,84.4275
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,87,79.3103,100.0,96.9231,78.6517,100.0
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,32,71.875,95.8333,85.7143,71.875,95.8333
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,636,92.6101,80.2387,96.4587,92.0123,80.2387
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,98,82.6531,97.7011,96.1538,82.8283,97.7011
+HG006,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,15,93.3333,93.3333,100.0,93.3333,93.3333
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,All indels,1460,92.1233,95.8828,97.6062,92.1233,95.8828
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 1–5 bp,633,93.5229,96.3082,98.0702,93.5433,96.3082
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 6–15 bp,79,79.7468,100.0,94.8276,78.75,100.0
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Insertions 16 bp or more,29,75.8621,95.6522,94.7368,75.8621,95.6522
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 1–5 bp,613,93.801,94.9045,97.8648,93.1746,94.9045
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 6–15 bp,89,87.6404,98.75,97.1429,87.6404,98.75
+HG007,Illumina TruSeq Exome,75,DeepVariant 1.0.0,Deletions 16 bp or more,17,88.2353,88.2353,87.5,88.2353,88.2353
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,All indels,1460,87.6027,70.1285,92.8185,87.6027,70.0749
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 1–5 bp,633,86.7299,78.6421,91.2281,86.7717,78.5007
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 6–15 bp,79,79.7468,94.0299,98.2759,78.75,94.0299
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Insertions 16 bp or more,29,79.3103,82.1429,94.7368,79.3103,82.1429
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 1–5 bp,613,90.3752,60.1042,93.9502,90.0,60.1042
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 6–15 bp,89,84.2697,89.4118,92.8571,84.2697,89.4118
+HG007,Illumina TruSeq Exome,75,GATK4 4.1.8.0,Deletions 16 bp or more,17,88.2353,71.4286,87.5,88.2353,71.4286
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,All indels,1460,89.2466,84.1068,95.6757,89.2466,84.1068
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 1–5 bp,633,90.2054,86.1654,95.4386,90.2362,86.1654
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 6–15 bp,79,79.7468,100.0,100.0,78.75,100.0
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Insertions 16 bp or more,29,62.069,94.7368,73.6842,62.069,94.7368
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 1–5 bp,613,91.8434,78.9402,96.6192,91.5873,78.9402
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 6–15 bp,89,82.0225,98.6667,94.2857,82.0225,98.6667
+HG007,Illumina TruSeq Exome,75,Strelka2 2.9.10,Deletions 16 bp or more,17,88.2353,93.75,87.5,88.2353,93.75
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1591,93.5889,95.6357,98.374,93.5889,95.5724
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,669,92.6756,93.8253,98.2487,92.4444,93.6747
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,88,84.0909,100.0,95.082,84.2697,100.0
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,25,72.0,94.7368,82.3529,72.0,94.7368
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,693,96.5368,96.7651,99.1843,96.4639,96.6292
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,93,91.3978,96.6292,98.5714,91.3978,96.6292
+HG001,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,23,100.0,95.8333,100.0,100.0,95.8333
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1781,91.3532,95.0885,97.5251,91.3532,95.0314
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,712,92.2753,94.6779,97.1108,92.2759,94.5378
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,116,76.7241,96.4706,92.5,76.0684,96.7033
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,34,70.5882,96.0,88.0,70.5882,96.0
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,784,94.6429,95.7447,99.1031,94.368,95.7447
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,104,84.6154,94.8454,98.5915,84.9057,94.8454
+HG002,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,31,87.0968,83.871,88.8889,87.0968,83.871
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1648,92.1117,93.921,97.5219,92.1117,93.8602
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,684,92.2515,93.6416,97.099,92.2414,93.4971
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,91,75.8242,96.9231,96.7213,75.2688,95.8904
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,31,77.4194,92.3077,81.8182,77.4194,92.3077
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,729,94.7874,93.883,98.5484,94.046,93.883
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,89,93.2584,96.5517,100.0,92.2222,96.5517
+HG003,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,24,83.3333,86.9565,90.0,83.3333,86.9565
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1703,90.5461,92.2987,96.5444,90.6635,92.3571
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,700,92.1429,91.9718,97.6471,91.1765,91.9718
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,106,74.5283,91.5663,91.1765,73.8318,91.954
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,28,82.1429,100.0,90.4762,82.1429,100.0
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,733,92.4966,92.1773,96.3608,92.4202,92.1773
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,100,85.0,93.8776,97.2603,86.4078,94.898
+HG004,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,36,88.8889,94.1176,93.1034,88.8889,94.1176
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1477,91.74,95.8071,98.0344,91.74,95.8071
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,596,92.1141,95.8478,98.5772,91.8469,95.8478
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,99,75.7576,94.7368,93.75,75.0,93.75
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,35,71.4286,100.0,76.9231,71.4286,96.1538
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,627,95.6938,96.378,99.2727,95.4331,96.378
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,101,88.1188,92.8571,97.2973,88.1188,92.8571
+HG005,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,19,89.4737,89.4737,93.3333,89.4737,89.4737
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1492,91.9571,94.1098,98.0096,92.0241,94.0428
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,624,91.8269,93.5484,97.9206,91.866,93.5484
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,87,78.1609,98.5714,93.5484,77.5281,98.5714
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,32,81.25,100.0,95.0,81.25,100.0
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,636,95.1258,93.5917,98.7544,94.6237,93.4426
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,98,87.7551,96.7742,97.2973,87.8788,96.7742
+HG006,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,15,93.3333,93.3333,100.0,93.3333,93.3333
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,All indels,1460,91.9178,96.3457,98.0488,91.9178,96.3457
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 1–5 bp,633,93.207,96.1353,98.3395,93.2283,96.1353
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 6–15 bp,79,81.0127,100.0,98.1481,80.0,100.0
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Insertions 16 bp or more,29,72.4138,100.0,88.2353,72.4138,100.0
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 1–5 bp,613,93.801,95.6731,98.4991,93.3333,95.6731
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 6–15 bp,89,86.5169,100.0,97.0588,86.5169,100.0
+HG007,Illumina TruSeq Exome,50,DeepVariant 1.0.0,Deletions 16 bp or more,17,88.2353,93.75,87.5,88.2353,93.75
